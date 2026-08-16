@@ -1,0 +1,97 @@
+name: agriverse_app
+description: AgriVerse AI – Intelligent Agriculture Companion
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.0
+  flutter: '>=3.44.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Networking
+  dio: ^5.7.0
+  connectivity_plus: ^6.1.4
+
+  # Local Storage
+  hive_ce: ^2.10.0
+  hive_ce_flutter: ^2.2.0
+  drift: ^2.25.0
+  sqlite3_flutter_libs: ^0.5.32
+  flutter_secure_storage: ^9.2.4
+  path_provider: ^2.1.6
+
+  # Firebase
+  firebase_core: ^3.13.0
+  firebase_auth: ^5.5.3
+  firebase_storage: ^12.4.3
+  firebase_messaging: ^15.2.4
+  firebase_crashlytics: ^4.3.3
+
+  # UI
+  google_fonts: ^6.2.1
+  fl_chart: ^0.70.2
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  lottie: ^3.3.1
+
+  # Camera & Media
+  camera: ^0.11.1
+  image_picker: ^1.1.2
+
+  # Location
+  geolocator: ^13.0.2
+
+  # Functional Programming
+  dartz: ^0.10.1
+
+  # Logging
+  talker: ^4.5.4
+  talker_dio_logger: ^4.5.4
+  talker_flutter: ^4.5.4
+
+  # Environment
+  flutter_dotenv: ^5.2.1
+
+  # Internationalization
+  intl: any
+
+  # Utils
+  uuid: ^4.5.1
+  equatable: ^2.0.7
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.15
+  freezed: ^2.5.8
+  json_serializable: ^6.9.4
+  riverpod_generator: ^2.6.3
+  drift_dev: ^2.25.0
+  mocktail: ^1.0.4
+  riverpod_lint: ^2.6.3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env.dev
+    - .env.staging
+    - .env.prod
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
